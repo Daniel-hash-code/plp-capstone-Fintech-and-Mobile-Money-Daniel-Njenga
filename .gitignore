@@ -1,0 +1,10 @@
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+data/pesapap.sqlite
+reports/figures/
